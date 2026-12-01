@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Store</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <script src="/js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Nexus Store</h1>
+        <p>Loja de roupas e tênis</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#carrinho">Carrinho</a>
+    </nav>
+
+    <section id="inicio">
+        <h2>Bem-vindo à nossa loja!</h2>
+        <p>Confira nossos produtos e escolha o que mais combina com você.</p>
+    </section>
+
+    <section id="produtos">
+        <h2>Produtos</h2>
+
+        <div class="produtos">
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTNOJf0RCMTtQfmpLoflv-KmIgpGjVMQD4QnjDn3kfO_4SsTVvPE4kBIVw&s=10" alt="Camiseta">
+                <h3>Camiseta</h3>
+                <p>R$ 80,00</p>
+                <button onclick="adicionar(1)">Adicionar</button>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJOrbbC6Tgh2_dOTStjdAvvN7gGcAzcdcWSYo0wKKeLw&s" alt="Moletom">
+                <h3>Moletom</h3>
+                <p>R$ 150,00</p>
+                <button onclick="adicionar(2)">Adicionar</button>
+            </div>
+
+            <div class="card">
+                <img src="https://imgcentauro-a.akamaihd.net/1024x1024/M150PI02A10.jpg" alt="Tênis">
+                <h3>Tênis</h3>
+                <p>R$ 250,00</p>
+                <button onclick="adicionar(3)">Adicionar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="carrinho">
+        <h2>Carrinho</h2>
+
+        <div id="itens"></div>
+
+        <h3>Total: R$ <span id="total">0.00</span></h3>
+
+        <button onclick="limparCarrinho()">Limpar carrinho</button>
+    </section>
+
+    <section id="pedido">
+        <h2>Finalizar pedido</h2>
+
+        <form id="formulario">
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="text" id="endereco" placeholder="Endereço" required>
+
+            <select id="pagamento" required>
+                <option value="">Forma de pagamento</option>
+                <option value="Pix">Pix</option>
+                <option value="Cartão">Cartão</option>
+                <option value="Dinheiro">Dinheiro</option>
+            </select>
+
+            <button type="submit">Finalizar pedido</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Nexus Store - 2026</p>
+    </footer>
+
+</body>
+</html>
